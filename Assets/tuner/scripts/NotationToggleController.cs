@@ -86,7 +86,7 @@ public class NotationToggleController : MonoBehaviour
     private void RefreshLabel()
     {
         if (buttonLabelText == null) return;
-        string nextLabel = useLatinNotation ? "LA-\nA" : "A-\nLA";
+        string nextLabel = useLatinNotation ? "LA-A" : "A-LA";
         if (buttonLabelText.text != nextLabel)
         {
             buttonLabelText.text = nextLabel;

@@ -20,7 +20,7 @@ public class AudioInputCromatico : MonoBehaviour
     [Header("Audio")]
     [SerializeField] private int deviceIndex = 0;
     [SerializeField] private int sampleRate = 44100;
-    [SerializeField] private int sampleWindow = 2048;
+    [SerializeField] private int sampleWindow = 4096;
     [SerializeField] private float noiseThreshold = 0.01f;
     [SerializeField] private float minFrequency = 30f;
     [SerializeField] private float maxFrequency = 1000f;
