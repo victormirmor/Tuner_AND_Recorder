@@ -1,0 +1,21 @@
+# ninja log v5
+12	2128	8195081129347243	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	a5fde5cfcaef84bf
+45	1981	8195081127685654	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	6ba4afe6436cc960
+62	2007	8195081127482284	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	19f1bfbf6b39744e
+24	2062	8195081128385005	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	f42142cd06711bc4
+34	2265	8195081130641802	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	19cff5774e52fa72
+2283	2739	8195081134887558	C:/Users/Mini Pc/Documents/GitHub/Tuner_AND_Recorder/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/3r5z5x18/obj/arm64-v8a/libswappywrapper.so	f7da84980303ba68
+2008	2282	8195081130944365	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	1e5b13552bace845
+2	2375	8195081131817319	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	ac866d90132e1f55
+1985	3297	8195081140986842	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	b0e9c7fa16be6084
+3297	3560	8195081143003931	C:/Users/Mini Pc/Documents/GitHub/Tuner_AND_Recorder/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/3r5z5x18/obj/arm64-v8a/libgame.so	261f1be978bd249b
+60	2520	8195086341692415	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	f42142cd06711bc4
+82	2546	8195086341776737	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	6ba4afe6436cc960
+95	2561	8195086341503938	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	19f1bfbf6b39744e
+2547	2798	8195086344742815	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	1e5b13552bace845
+19	2848	8195086345015619	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	a5fde5cfcaef84bf
+70	2897	8195086345843940	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	19cff5774e52fa72
+46	3099	8195086347808087	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	ac866d90132e1f55
+2798	3246	8195086348507448	C:/Users/Mini Pc/Documents/GitHub/Tuner_AND_Recorder/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/3r5z5x18/obj/arm64-v8a/libswappywrapper.so	f7da84980303ba68
+2521	3978	8195086356673647	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	b0e9c7fa16be6084
+3978	4208	8195086358340201	C:/Users/Mini Pc/Documents/GitHub/Tuner_AND_Recorder/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/3r5z5x18/obj/arm64-v8a/libgame.so	261f1be978bd249b
