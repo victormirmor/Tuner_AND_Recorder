@@ -4,12 +4,6 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes:
-  - enabled: 1
-    path: Assets/tuner/Scenes/Only_pitch.unity
-    guid: b0fb572bdbdac6c4685ab4b57b192f71
-  - enabled: 0
-    path: Assets/tuner/Scenes/1.0_version_PC.unity
-    guid: 60519ebb20b00c2b9a5285ce4fe4a872
+  m_Scenes: []
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
