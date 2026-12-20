@@ -144,7 +144,7 @@ public class A4ReferenceController : MonoBehaviour
     {
         if (changeNoticeText == null) return;
 
-        changeNoticeText.text = $"A4 cambiado a {Mathf.RoundToInt(hz)}HZ";
+        changeNoticeText.text = $"A4= {Mathf.RoundToInt(hz)}HZ";
         CancelInvoke(nameof(ClearChangeNotice));
         Invoke(nameof(ClearChangeNotice), Mathf.Max(0.1f, changeNoticeDuration));
     }
